@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Portfolio of Jayesg Ghevde - developer, designer, problem-solver." />
+  <title>Jayesh Ghevde — Portfolio</title>
+  <!-- Link to stylesheet -->
+  <link rel="stylesheet" href="file.css" />
+  <!-- Fallback font and icon -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Jayesg Ghevde</a>
+
+      <nav id="nav" class="nav">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="controls">
+        <button id="themeToggle" class="btn icon-btn" aria-label="Toggle theme">🌓</button>
+        <button id="navToggle" class="btn icon-btn mobile-only" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero container">
+      <div class="hero-left">
+        <h1>Hi — I’m <span class="accent">Jayesg Ghevde</span></h1>
+        <p class="lead">I build accessible, performant web experiences. I enjoy solving problems with clean code and thoughtful design.</p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="#contact" class="btn ghost">Get in touch</a>
+        </div>
+        <ul class="meta-list">
+          <li><strong>Role:</strong> Web Developer</li>
+          <li><strong>Location:</strong> Remote / Open to opportunities</li>
+        </ul>
+      </div>
+      <div class="hero-right">
+        <div class="card profile-card">
+          <img src="https://via.placeholder.com/300x300.png?text=Jayesg" alt="Jayesg Ghevde" class="profile-img"/>
+          <div class="profile-info">
+            <h3>Jayesg Ghevde</h3>
+            <p>Developer • Designer • Problem Solver</p>
+            <div class="socials">
+              <!-- update links to your profiles -->
+              <a href="#" aria-label="GitHub" title="GitHub">GitHub</a>
+              <a href="#" aria-label="LinkedIn" title="LinkedIn">LinkedIn</a>
+              <a href="#" aria-label="Twitter" title="Twitter">X</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="container section">
+      <h2 class="section-title">About</h2>
+      <div class="about-grid">
+        <div>
+          <p>I create web apps and sites with an emphasis on clean UI, performance and maintainable code. My toolbelt includes HTML, CSS, JavaScript and modern frameworks when needed. I enjoy collaborating on product problems and turning ideas into polished experiences.</p>
+          <p>I'm detail-oriented, love writing readable code, and focus on accessibility and performance.</p>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <div class="stat-number">5+</div>
+            <div class="stat-label">Years experience</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">20+</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Client satisfaction (target)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="container section">
+      <h2 class="section-title">Skills</h2>
+      <div class="skill-chips">
+        <span class="chip">HTML5</span>
+        <span class="chip">CSS3</span>
+        <span class="chip">JavaScript (ES6+)</span>
+        <span class="chip">Responsive Design</span>
+        <span class="chip">Accessibility</span>
+        <span class="chip">React / Vue (optional)</span>
+        <span class="chip">Performance Optimization</span>
+        <span class="chip">Git</span>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="container section">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="ui">UI</button>
+        <button class="filter-btn" data-filter="tooling">Tooling</button>
+      </div>
+
+      <div id="projectsGrid" class="projects-grid">
+        <!-- sample project cards -->
+        <article class="project-card" data-type="web">
+          <img src="https://via.placeholder.com/600x360.png?text=Project+One" alt="Project One">
+          <div class="project-body">
+            <h3>Project One</h3>
+            <p>Responsive site with accessible components and fast load times.</p>
+            <div class="project-actions">
+              <button class="btn small details-btn" data-title="Project One" data-desc="Full description for Project One. Built with plain JS and modern CSS.">Details</button>
+              <a class="btn small ghost" href="#" target="_blank" rel="noopener">Live</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-type="ui">
+          <img src="https://via.placeholder.com/600x360.png?text=Project+Two" alt="Project Two">
+          <div class="project-body">
+            <h3>Project Two</h3>
+            <p>Design system and component library used across multiple products.</p>
+            <div class="project-actions">
+              <button class="btn small details-btn" data-title="Project Two" data-desc="Design system with tokens, components and docs.">Details</button>
+              <a class="btn small ghost" href="#" target="_blank" rel="noopener">Repo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-type="tooling">
+          <img src="https://via.placeholder.com/600x360.png?text=Project+Three" alt="Project Three">
+          <div class="project-body">
+            <h3>Project Three</h3>
+            <p>CLI tool to speed up builds and deployments.</p>
+            <div class="project-actions">
+              <button class="btn small details-btn" data-title="Project Three" data-desc="A developer tool that reduces build times.">Details</button>
+              <a class="btn small ghost" href="#" target="_blank" rel="noopener">Repo</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container section">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <form id="contactForm" class="contact-form" novalidate>
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required placeholder="Your name" />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required placeholder="you@example.com" />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="6" required placeholder="How can I help?"></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn">Send message</button>
+            <button type="button" id="copyEmail" class="btn ghost">Copy email</button>
+          </div>
+          <p id="formMsg" class="form-msg" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="contact-info">
+          <h3>Let's talk</h3>
+          <p>If you'd like to work together, reach out — I generally reply within a few business days.</p>
+          <ul>
+            <li><strong>Email:</strong> <a href="mailto:hello@jayesg.com">hello@jayesg.com</a></li>
+            <li><strong>Location:</strong> Remote</li>
+          </ul>
+          <div class="mini-card">
+            <strong>Availability:</strong>
+            <p>Open to freelance and full-time opportunities.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Jayesg Ghevde — Built with care.</p>
+      <p class="small">Made accessible, responsive and fast.</p>
+    </div>
+  </footer>
+
+  <!-- Project details modal -->
+  <div id="modal" class="modal" role="dialog" aria-hidden="true">
+    <div class="modal-content" role="document">
+      <button id="modalClose" class="modal-close" aria-label="Close">✕</button>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <div class="modal-actions">
+        <a id="modalLive" class="btn" href="#" target="_blank" rel="noopener">Open</a>
+        <button id="modalClose2" class="btn ghost">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
